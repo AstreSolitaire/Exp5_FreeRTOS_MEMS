@@ -1,0 +1,25 @@
+# Keil MDK build intermediates
+MDK-ARM/Exp5_FreeRTOS_MEMS/*
+!MDK-ARM/Exp5_FreeRTOS_MEMS/Exp5_FreeRTOS_MEMS.hex
+!MDK-ARM/Exp5_FreeRTOS_MEMS/Exp5_FreeRTOS_MEMS.bin
+
+# Keil user-specific files
+MDK-ARM/*.uvguix.*
+MDK-ARM/*.lst
+MDK-ARM/build*.log
+MDK-ARM/DebugConfig/
+MDK-ARM/RTE/
+
+# CubeMX regeneration logs
+regen*.log
+cubemx.log
+
+# Python
+__pycache__/
+*.pyc
+tools/logs/
+
+# OS
+Thumbs.db
+.DS_Store
+MDK-ARM/flash.log

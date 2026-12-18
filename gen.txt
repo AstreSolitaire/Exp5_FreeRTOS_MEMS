@@ -1,0 +1,3 @@
+config load Exp5_FreeRTOS_MEMS.ioc
+project generate
+exit
